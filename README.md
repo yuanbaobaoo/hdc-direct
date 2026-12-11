@@ -33,7 +33,7 @@ hdc-direct 跳过 server 层，直接实现 host ↔ daemon 协议：
 
 ### 适用场景
 
-- 在鸿蒙 PC 上以 HAP 形式发布的 IDE / 终端里调用设备（zcode-ohos 即此场景）
+- 在鸿蒙 PC 上以 HAP 形式发布的 IDE / 终端里调用设备（ZCodeX 即此场景）
 - 无法启动 hdc server、但能访问本机回环 TCP 的环境
 - 需要把 devecocli 等依赖 `hdc` 的工具接到一条可用通道上
 

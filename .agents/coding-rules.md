@@ -120,7 +120,7 @@
 - 只构建当前项目，不做全量构建；
 - 发布流程：`npm run typecheck` → `npm test` → `npm run pack:release`；
 - 发布资产命名固定为 `hdc-direct-<version>.tar.gz` / `.sha256` / `.json`，
-  下游（如 zcode-ohos）按此约定拉取，改名需同步通知下游。
+  下游（如 ZCodeX）按此约定拉取，改名需同步通知下游。
 
 ---
 

@@ -69,7 +69,7 @@ for (const file of STAGE_FILES) {
     fs.copyFileSync(path.join(root, file), path.join(stage, file));
 }
 
-// 版本元信息：供下游（zcode-ohos）判断协议兼容性
+// 版本元信息：供下游（ZCodeX）判断协议兼容性
 fs.writeFileSync(
     path.join(outDir, `${stageName}.json`),
     `${JSON.stringify(
